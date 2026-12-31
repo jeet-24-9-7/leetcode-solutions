@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0217-contains-duplicate](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0015-3sum) |
+| [0047-permutations-ii](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0414-third-maximum-number) |
@@ -191,4 +193,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/jeet-24-9-7/leetcode-solutions/tree/master/0047-permutations-ii) |
 <!---LeetCode Topics End-->
